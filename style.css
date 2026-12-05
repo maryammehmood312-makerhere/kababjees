@@ -1,18 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+:root {
+    --redcolor: #fc0a0a;
+}
 
 .navbar {
-    width: 80%;
     margin: 0 auto;
     display: flex;
-    font-size: 1.1rem;
+    font-size: 13px;
     justify-content: space-between;
     justify-content: center;
     margin-top: 40px;
     border-radius: 50px;
     background-color: rgb(180, 206, 206);
-    gap: 50px;
-    font-size: 23px;
-    font-family: 'Times New Roman', Times, serif;
+    gap:30px;
+    font-size: 18px;
     background-color: gainsboro;
 }
 
@@ -22,18 +24,25 @@
     border-radius: 20px;
     padding: 10px;
     font-family: "Roboto", sans-serif;
-    border: solid;
-    border-color: gray;
+    border: solid 1px;
+    border-color: #80808093;
 }
 
 .first2 {
     margin-top: 30px;
     margin-bottom: 30px;
-    border-radius: 20px;
     padding: 10px;
     font-family: "Roboto", sans-serif;
-    border: solid;
-    border-color: gray;
+    border-left: solid 2px;
+    border-color: #80808093;
+}
+
+.centerpic {
+    margin-top: -30px;
+}
+
+.centerpic img {
+    width: 250px;
 }
 
 .first3 {
@@ -42,34 +51,125 @@
     border-radius: 20px;
     padding: 10px;
     font-family: "Roboto", sans-serif;
-    border: solid;
-    border-color: gray;
+    border: solid 1px;
+    border-color: #80808093;
 }
 
 .first4 {
     padding-top: 30px;
+    border-left: solid 2px;
+    border-right: solid 2px;
+    backdrop-filter: blur(10px);
+    border-color: #80808093;
+}
+
+.navbar button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
 }
 
 .first5 {
     padding: 50px;
 }
 
-.main {
-    width: 90%;
-    margin: 0 auto;
-}
-
-.img {
-    margin-top: 30px;
-}
-
-.img img {
+/*-----------------center img-----------------*/
+.main img {
+    width: 100%;
     border-radius: 30px;
 }
 
-.main2 {
+.main img {
     margin-top: 30px;
+}
+
+.main2 {
+    margin-top: 25px;
     display: flex;
     justify-content: center;
     gap: 30px;
+}
+
+.main2 img {
+    border-radius: 20px;
+    width: 90px;
+    transition: transform 0.3s ease;
+}
+
+.main2 img:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.main2 div p {
+    color: var(--redcolor);
+    font-weight: bold;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+}
+
+/*-----------------search bar-----------------*/
+.search {
+    display: flex;
+    background: #f3f3f3;
+    padding: 8px;
+    border-radius: 50px;
+    width: 400px;
+    margin: 0 auto;
+    color: var(--redcolor)
+}
+
+.search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    padding-left: 10px;
+
+}
+
+.search button {
+    color: var(--redcolor);
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+}
+.pop p{
+  font-family: "Open Sans", sans-serif;
+  font-size: 17px;
+  margin-left: 80px;
+  margin-top: 0px;
+}
+/*-------------CARDA----------------*/
+.cards{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.cards img{
+    border-radius: 20px;
+     transition: transform 0.3s ease;
+}
+
+.cards img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.cards p{
+    font-family: "Black Ops One", system-ui;
+   margin-top:20px;
+   font-weight: bold;
+}
+.cardtext{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/*-----------------arabic img-----------------*/
+.arabic{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
 }
